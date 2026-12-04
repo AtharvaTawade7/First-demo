@@ -1,4 +1,4 @@
 # First-demo
 this is my first repos
 <br>
-author atharva
+author atharva(rit)
